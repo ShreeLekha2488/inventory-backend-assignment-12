@@ -1,0 +1,28 @@
+{
+  "name": "inventory-backend",
+  "version": "1.0.0",
+  "description": "Simple Inventory Management System using Node.js and Express",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js",
+    "dev": "nodemon main.js",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "inventory",
+    "nodejs",
+    "express",
+    "crud",
+    "backend"
+  ],
+  "author": "Shree Lekha",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
